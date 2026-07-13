@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Prashant Rajak - B.Tech Information Technology Student Portfolio">
+    <meta name="keywords" content="Prashant Rajak, Portfolio, B.Tech IT, Web Developer, HTML5">
+    <meta name="author" content="Prashant Rajak">
+
+    <title>Prashant Rajak | Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#0d6efd;
+            color:#fff;
+            text-align:center;
+            padding:30px;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+            gap:20px;
+            margin-top:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        nav a:hover,
+        nav a:focus{
+            color:yellow;
+        }
+
+        main{
+            max-width:1000px;
+            margin:auto;
+            padding:20px;
+        }
+
+        section{
+            background:white;
+            margin:20px 0;
+            padding:20px;
+            border-radius:8px;
+        }
+
+        article{
+            margin-top:15px;
+            padding:15px;
+            background:#f9f9f9;
+            border-left:5px solid #0d6efd;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        form{
+            display:grid;
+            gap:15px;
+        }
+
+        input,
+        textarea{
+            padding:10px;
+            font-size:16px;
+        }
+
+        button{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:12px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#084298;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Prashant Rajak</h1>
+    <p>B.Tech Information Technology Student</p>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! My name is <strong>Prashant Rajak</strong>. I am a
+        <strong>B.Tech Information Technology (IT)</strong> student with a
+        strong interest in web development, programming, and modern technology.
+        I enjoy learning new skills and creating responsive, accessible websites.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <article>
+        <h3>Bachelor of Technology (Information Technology)</h3>
+        <p>Currently pursuing B.Tech in Information Technology.</p>
+    </article>
+
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript (Basic)</li>
+        <li>Responsive Web Design</li>
+        <li>Git & GitHub</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <article>
+        <h3>Personal Portfolio Website</h3>
+        <p>Designed a responsive portfolio website using semantic HTML5 and CSS.</p>
+    </article>
+
+    <article>
+        <h3>Student Registration Form</h3>
+        <p>Created an accessible registration form with HTML5 validation features.</p>
+    </article>
+
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form aria-label="Contact Form">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Prashant Rajak | B.Tech Information Technology Student</p>
+</footer>
+
+</body>
+</html>
